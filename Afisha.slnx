@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/Afisha.Api/Afisha.Api.csproj" />
+    <Project Path="backend/Afisha.Tests/Afisha.Tests.csproj" />
+  </Folder>
+</Solution>

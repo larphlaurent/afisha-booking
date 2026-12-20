@@ -1,0 +1,52 @@
+# OS / редакторы
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+*.user
+*.suo
+
+# .NET
+bin/
+obj/
+TestResults/
+*.trx
+coverage/
+*.coverage
+*.coveragexml
+
+# SQLite (локальная БД приложения)
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sqlite-shm
+*.sqlite-wal
+# Демо-база с тестовыми данными хранится в репозитории
+!backend/Afisha.Api/afisha.db
+
+# Node / Vite
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.tsbuildinfo
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Логи и локальное окружение
+*.log
+.env
+.env.*
+!.env.example
+
+# Word-документы (отчёт хранится локально, не в репозитории)
+*.docx
